@@ -1,4 +1,4 @@
-# Hi, I'm Anirudha98
+# Hi, I'm Anirudha Rao
 
 I build machine learning and web projects with Python, TypeScript and React, and I'm getting into open source.
 
